@@ -1,0 +1,3 @@
+# secret vars
+
+export DEV_DIR=~/Documents/dev
