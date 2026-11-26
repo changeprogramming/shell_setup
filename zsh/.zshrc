@@ -4,6 +4,9 @@
 
 export WORKTREE=$DEV_DIR/worktree
 
+# Claude Code defaults
+export EDITOR="idea"
+
 ### ALIASES
 
 alias k=kubectl
@@ -60,7 +63,7 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
-nvm use 22
+nvm use 24
 export NODE_PATH=`npm root -g`
 
 # Python
@@ -68,6 +71,8 @@ export NODE_PATH=`npm root -g`
 export PYENV_ROOT="$HOME/.pyenv"
 [[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"
 eval "$(pyenv init - zsh)"
+
+eval "$(pyenv virtualenv-init -)"
 
 # Java
 
