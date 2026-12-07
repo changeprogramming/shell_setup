@@ -3,6 +3,7 @@
 # note any commands in ~/.zprofile
 
 export WORKTREE=$DEV_DIR/worktree
+export FONTCONFIG_PATH=~/kicad/fonts.conf
 
 # Claude Code defaults
 export EDITOR="idea"
@@ -13,6 +14,7 @@ alias k=kubectl
 alias l="ls -lah"
 alias p="pwd"
 alias tf="terraform"
+alias kicad-cli=$KICAD_BINARIES/kicad-cli
 
 ### HELPER FUNCTIONS
 
